@@ -9,9 +9,19 @@
             <link>https://emehedinti.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 28 Nov 2026 09:01:09 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 14:53:51 GMT</lastBuildDate>
         <atom:link href="https://emehedinti.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Frig accentuat în județul Mehedinți: noua avertizare ANM expiră miercuri la ora 10:00]]></title>
+            <description><![CDATA[ANM a inclus județul Mehedinți în atenționarea din 29 noiembrie–2 decembrie. Minimele regionale sunt estimate la −18…−10 °C, iar gerul se extinde în nopțile următoare.]]></description>
+            <link>https://emehedinti.ro/post/cod-galben-ger-emehedinti-29-noiembrie-2-decembrie-2026</link>
+            <guid isPermaLink="true">https://emehedinti.ro/post/cod-galben-ger-emehedinti-29-noiembrie-2-decembrie-2026</guid>
+            <category><![CDATA[Evenimente si cultura]]></category>
+            <category><![CDATA[EVENIMENT]]></category>
+            <pubDate>Sat, 28 Nov 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/cod-galben-ger-emehedinti-29-noiembrie-2-decembrie-2026.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Cod galben ANM în Drobeta-Turnu Severin și județul Mehedinți: ninsori consistente până duminică]]></title>
             <description><![CDATA[ANM a emis cod galben pentru Mehedinți: 15–20 cm de zăpadă, izolat peste 25 cm; intervalele diferă între fenomenele din 28 și 29 noiembrie.]]></description>
@@ -189,16 +199,6 @@
             <category><![CDATA[Evenimente si cultura]]></category>
             <pubDate>Sat, 21 Nov 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://images.pexels.com/photos/33129/popcorn-movie-party-entertainment.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Horoscop zilnic azi – dragoste, bani și sănătate pentru fiecare zodie – 22 noiembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 22 noiembrie 2026 Berbec General: Interpretare astrologică: energia zilei cere claritate în decizii și priorități; este un moment potrivit pentru a revizui proiecte începute. Evitați concluziile pripite și verificați faptele înainte de a le comunica. Dacă apare un obstacol, tratați-l ca o informație utilă, nu ca o critică personală. Dragoste: Comunicarea directă]]></description>
-            <link>https://emehedinti.ro/post/horoscop-zilnic-azi-dragoste-bani-si-sanatate-pentru-fiecare-zodie-22-noiembrie-2026</link>
-            <guid isPermaLink="true">https://emehedinti.ro/post/horoscop-zilnic-azi-dragoste-bani-si-sanatate-pentru-fiecare-zodie-22-noiembrie-2026</guid>
-            <category><![CDATA[Azi in Drobeta‑Turnu Severin]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Sat, 21 Nov 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

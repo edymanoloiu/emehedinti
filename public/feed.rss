@@ -9,9 +9,20 @@
             <link>https://emehedinti.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 14:53:51 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 19:42:58 GMT</lastBuildDate>
         <atom:link href="https://emehedinti.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Sărbători cu copiii în Drobeta-Turnu Severin: locuri de vizitat și un plan fără grabă]]></title>
+            <description><![CDATA[Idei de sărbători cu copiii în Drobeta-Turnu Severin: Muzeul Regiunii Porților de Fier, o plimbare de iarnă și ce program trebuie verificat înainte de plecare.]]></description>
+            <link>https://emehedinti.ro/post/ce-sa-faci-cu-copiii-de-sarbatori-in-drobeta-turnu-severin-ghid-pentru-familii-2</link>
+            <guid isPermaLink="true">https://emehedinti.ro/post/ce-sa-faci-cu-copiii-de-sarbatori-in-drobeta-turnu-severin-ghid-pentru-familii-2</guid>
+            <category><![CDATA[Local]]></category>
+            <category><![CDATA[Drobeta-Turnu Severin]]></category>
+            <category><![CDATA[Sărbători cu copiii]]></category>
+            <pubDate>Sun, 29 Nov 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/ce-sa-faci-cu-copiii-de-sarbatori-in-drobeta-turnu-severin-ghid-pentru-familii-2.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Frig accentuat în județul Mehedinți: noua avertizare ANM expiră miercuri la ora 10:00]]></title>
             <description><![CDATA[ANM a inclus județul Mehedinți în atenționarea din 29 noiembrie–2 decembrie. Minimele regionale sunt estimate la −18…−10 °C, iar gerul se extinde în nopțile următoare.]]></description>
@@ -190,15 +201,6 @@
             <category><![CDATA[Azi in Drobeta‑Turnu Severin]]></category>
             <pubDate>Sat, 21 Nov 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://upload.wikimedia.org/wikipedia/commons/7/77/Turnul_de_ap%C4%83_din_Drobeta_Turnu_Severin.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimentele culturale remarcabile din Drobeta Turnu-Severin pe 22 noiembrie 2026]]></title>
-            <description><![CDATA[Pe 22 noiembrie 2026, Drobeta Turnu-Severin se pregătește să-și întâmpine vizitatorii cu o serie de evenimente culturale relevante, incluzând expoziții de artă și proiecții de film. Iată un rezumat al activităților culturale cele mai importante din oraș.]]></description>
-            <link>https://emehedinti.ro/post/evenimentele-culturale-remarcabile-din-drobeta-turnu-severin-pe-22-noiembrie-2026</link>
-            <guid isPermaLink="true">https://emehedinti.ro/post/evenimentele-culturale-remarcabile-din-drobeta-turnu-severin-pe-22-noiembrie-2026</guid>
-            <category><![CDATA[Evenimente si cultura]]></category>
-            <pubDate>Sat, 21 Nov 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.pexels.com/photos/33129/popcorn-movie-party-entertainment.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

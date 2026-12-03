@@ -49,6 +49,7 @@ const GillionSiteFooter = ({ recentPosts = [], footerCategories = [] }) => {
 
 			<div className="gillion-site-footer__legal">
 				<ul>
+					<li><a href="https://advertoriale247.ro/advertoriale?site=emehedinti.ro&utm_source=emehedinti.ro&utm_medium=owned_footer&utm_campaign=local_publication" rel="sponsored">Publicitate pe emehedinti.ro prin Advertoriale247</a></li>
 					<li><Link href="/reteaua-weboratory">Rețeaua Weboratory</Link></li>
 					<li><Link href="/termeni-si-conditii">Termeni și Condiții</Link></li>
 					<li><Link href="/gdpr">GDPR</Link></li>

@@ -9,7 +9,7 @@
             <link>https://emehedinti.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 09:06:58 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 15:49:34 GMT</lastBuildDate>
         <atom:link href="https://emehedinti.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
         <item>
@@ -59,6 +59,16 @@
             <category><![CDATA[Horoscop]]></category>
             <pubDate>Fri, 04 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Post de îngrijitor pentru vârstnici la Ilovița: termenul din calendar este 16 decembrie]]></title>
+            <description><![CDATA[Primăria caută un lucrător pentru servicii la domiciliu în echipa comunitară integrată; portalul afișează și un termen contradictoriu.]]></description>
+            <link>https://emehedinti.ro/post/ingrijitor-varstnici-ilovita-post-temporar-calendar-concurs</link>
+            <guid isPermaLink="true">https://emehedinti.ro/post/ingrijitor-varstnici-ilovita-post-temporar-calendar-concurs</guid>
+            <category><![CDATA[Mehedinți]]></category>
+            <category><![CDATA[Locuri de muncă]]></category>
+            <pubDate>Fri, 04 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/ingrijitor-varstnici-ilovita-post-temporar-calendar-concurs.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Două terenuri din Drobeta intră în proceduri de licitație]]></title>
@@ -195,15 +205,6 @@
             <category><![CDATA[Cod galben]]></category>
             <pubDate>Tue, 01 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/cod-galben-frig-mehedinti-3-decembrie-2026-1.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimente culturale deosebite în Drobeta Turnu-Severin pe 2 decembrie 2026]]></title>
-            <description><![CDATA[Pe 2 decembrie 2026, Drobeta Turnu-Severin se bucură de o serie de evenimente culturale, inclusiv spectacole pentru copii și activități caritabile, contribuind la atmosfera sărbătorilor de iarnă.]]></description>
-            <link>https://emehedinti.ro/post/evenimente-culturale-deosebite-in-drobeta-turnu-severin-pe-2-decembrie-2026</link>
-            <guid isPermaLink="true">https://emehedinti.ro/post/evenimente-culturale-deosebite-in-drobeta-turnu-severin-pe-2-decembrie-2026</guid>
-            <category><![CDATA[Evenimente si cultura]]></category>
-            <pubDate>Tue, 01 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.pexels.com/photos/33129/popcorn-movie-party-entertainment.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

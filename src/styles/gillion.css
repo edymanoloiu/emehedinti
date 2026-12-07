@@ -94,7 +94,7 @@ body.gillion-theme .main-nav-toggler {
 }
 
 .gillion-nav {
-  display: none;
+  display: none !important;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -136,7 +136,7 @@ body.gillion-theme .main-nav-toggler {
 }
 
 .gillion-mobile-toggle {
-  display: flex;
+  display: flex !important;
   flex-direction: column;
   gap: 5px;
   background: none;
@@ -158,6 +158,88 @@ body.gillion-theme .main-nav-toggler {
   }
   .gillion-mobile-toggle {
     display: none;
+  }
+}
+
+/* Homepage internal-link hub */
+.gillion-quick-links {
+  border-bottom: 1px solid var(--gillion-border);
+  background: #fafafa;
+}
+
+.gillion-quick-links__inner {
+  max-width: var(--gillion-container);
+  margin: 0 auto;
+  padding: 28px 24px;
+  display: grid;
+  grid-template-columns: minmax(220px, 0.9fr) 2fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.gillion-quick-links__heading h2 {
+  margin: 0 0 8px;
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.gillion-quick-links__heading p:last-child {
+  margin: 0;
+  color: var(--gillion-text-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.gillion-section-kicker {
+  margin: 0 0 7px;
+  color: var(--gillion-accent);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.gillion-quick-links__list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.gillion-quick-links__list li a {
+  display: block;
+  height: 100%;
+  padding: 13px 14px;
+  border: 1px solid var(--gillion-border);
+  border-radius: var(--gillion-radius);
+  background: #fff;
+  color: var(--gillion-text);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.25;
+  text-decoration: none;
+  transition: border-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+.gillion-quick-links__list li a:hover,
+.gillion-quick-links__list li a:focus-visible {
+  border-color: var(--gillion-accent);
+  color: var(--gillion-accent);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 767px) {
+  .gillion-quick-links__inner {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding-top: 24px;
+    padding-bottom: 24px;
+  }
+
+  .gillion-quick-links__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 

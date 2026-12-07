@@ -3,6 +3,7 @@ import { fetchPartnerSitemaps } from "../../lib/partnerRssFeeds";
 import { isRecomandarePost } from "../../lib/recomandarePosts";
 import HeadMeta from "../components/elements/HeadMeta";
 import HeaderOne from "../components/header/HeaderOne";
+import GillionQuickLinks from "../components/gillion/GillionQuickLinks";
 import GillionHeroGrid from "../components/gillion/GillionHeroGrid";
 import GillionTopBar from "../components/gillion/GillionTopBar";
 import GillionSpotlight from "../components/gillion/GillionSpotlight";
@@ -50,6 +51,7 @@ const HomeOne = ({
 				twitterDescription={publication.seo.twitter.description}
 			/>
 			<HeaderOne />
+			<GillionQuickLinks />
 			<GillionHeroGrid posts={heroPosts} />
 			<GillionTopBar posts={topBarPosts} />
 			<GillionSpotlight posts={spotlightPosts} />

@@ -24,14 +24,6 @@ const HeaderOne = () => {
 						</div>
 					</Link>
 
-					<ul className="gillion-nav">
-						{MenuData.map((item, index) => (
-							<li key={index}>
-								<Link href={item.path}>{item.label}</Link>
-							</li>
-						))}
-					</ul>
-
 					<div className="gillion-header__actions">
 						<button
 							type="button"

@@ -70,7 +70,7 @@ export default HomeOne;
 
 
 
-export async function getServerSideProps({ res }) {
+export async function getStaticProps({ res }) {
 	if (res) {
 		res.setHeader(
 			"Cache-Control",

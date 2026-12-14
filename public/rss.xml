@@ -9,9 +9,18 @@
             <link>https://emehedinti.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 13 Dec 2026 14:07:34 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 13:13:02 GMT</lastBuildDate>
         <atom:link href="https://emehedinti.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[„Povești din autism”, volum gratuit cu mărturii ale părinților. Inițiativa ajunge și în Mehedinți]]></title>
+            <description><![CDATA[Cartea coordonată de Paul Constantin Cojocaru poate fi citită gratuit online. Organizatorii spun că Terapia 3C este prezentă și în Mehedinți.]]></description>
+            <link>https://emehedinti.ro/post/povesti-din-autism-carte-gratuita-parinti-mehedinti</link>
+            <guid isPermaLink="true">https://emehedinti.ro/post/povesti-din-autism-carte-gratuita-parinti-mehedinti</guid>
+            <category><![CDATA[Știri locale]]></category>
+            <pubDate>Sun, 13 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/povesti-din-autism-carte-gratuita-parinti-mehedinti.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Aglomerație la intrarea în țară prin Porțile de Fier I, semnalată de Poliția de Frontieră]]></title>
             <description><![CDATA[Instituția a anunțat sâmbătă suplimentarea personalului și folosirea tuturor arterelor disponibile; Porțile de Fier II este o alternativă.]]></description>
@@ -197,16 +206,6 @@
             <category><![CDATA[Azi in Drobeta‑Turnu Severin]]></category>
             <pubDate>Mon, 23 Nov 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/cod-galben-anm-24-noiembrie-mh-emehedinti-24-noiembrie-2026.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Horoscop azi – previziuni zilnice pentru toate zodiile – 24 noiembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 24 noiembrie 2026 Berbec General: Ziua aduce oportunitatea de a clarifica priorități profesionale; începeți cu sarcini concrete și verificați cerințele înainte de a lua inițiative majore. Observație: această descriere este generală și nu înlocuiește consultanța specializată. Dragoste: Comunicarea directă poate lămuri neînțelegeri mai vechi; evitați reproșurile generalizate și concentrați-vă pe exemple punctualizate.]]></description>
-            <link>https://emehedinti.ro/post/horoscop-azi-previziuni-zilnice-pentru-toate-zodiile-24-noiembrie-2026</link>
-            <guid isPermaLink="true">https://emehedinti.ro/post/horoscop-azi-previziuni-zilnice-pentru-toate-zodiile-24-noiembrie-2026</guid>
-            <category><![CDATA[Azi in Drobeta‑Turnu Severin]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Mon, 23 Nov 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

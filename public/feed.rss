@@ -9,9 +9,18 @@
             <link>https://emehedinti.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 14 Dec 2026 13:13:02 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 16:46:12 GMT</lastBuildDate>
         <atom:link href="https://emehedinti.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Foc la două locuințe din Căzănești: acoperiș afectat la Ilovu, grindă arsă la Poiana]]></title>
+            <description><![CDATA[ISU Mehedinți indică jarul nestins și protecția insuficientă a coșului drept cauze probabile ale intervențiilor din weekend.]]></description>
+            <link>https://emehedinti.ro/post/incendii-weekend-mehedinti-rosiori-ilovu-2026</link>
+            <guid isPermaLink="true">https://emehedinti.ro/post/incendii-weekend-mehedinti-rosiori-ilovu-2026</guid>
+            <category><![CDATA[Știri locale]]></category>
+            <pubDate>Mon, 14 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/incendii-weekend-mehedinti-rosiori-ilovu-2026.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[„Povești din autism”, volum gratuit cu mărturii ale părinților. Inițiativa ajunge și în Mehedinți]]></title>
             <description><![CDATA[Cartea coordonată de Paul Constantin Cojocaru poate fi citită gratuit online. Organizatorii spun că Terapia 3C este prezentă și în Mehedinți.]]></description>
@@ -197,15 +206,6 @@
             <category><![CDATA[Azi in Drobeta‑Turnu Severin]]></category>
             <pubDate>Tue, 24 Nov 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/mehedinti-exercitiu-emehedinti-25-noiembrie-2026.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Cod galben de vânt și ninsori viscolite — județul Mehedinți pe harta ANM]]></title>
-            <description><![CDATA[Datele oficiale pentru cititorii locali: avertizarea emisă pe 24 noiembrie este valabilă în două intervale; harta oficială include județul Mehedinți.]]></description>
-            <link>https://emehedinti.ro/post/cod-galben-anm-24-noiembrie-mh-emehedinti-24-noiembrie-2026</link>
-            <guid isPermaLink="true">https://emehedinti.ro/post/cod-galben-anm-24-noiembrie-mh-emehedinti-24-noiembrie-2026</guid>
-            <category><![CDATA[Azi in Drobeta‑Turnu Severin]]></category>
-            <pubDate>Mon, 23 Nov 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/cod-galben-anm-24-noiembrie-mh-emehedinti-24-noiembrie-2026.webp" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

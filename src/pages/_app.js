@@ -1,7 +1,7 @@
 import Script from 'next/script'
 import ConsentFooter from "../components/consentFooter";
 import Router from 'next/router';
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 
 import "bootstrap/dist/css/bootstrap.css";
 import "../styles/style.css";
@@ -9,6 +9,10 @@ import "../styles/gillion.css";
 import "../styles/gillion-home.css";
 
 function MyApp({ Component, pageProps }) {
+	const [hasConsent, setHasConsent] = useState(false);
+	useEffect(() => {
+		setHasConsent(document.cookie.split("; ").some((cookie) => cookie === "drobetaConsent=true"));
+	}, []);
 	useEffect(() => {
 		const loadLink = (href) => {
 			const link = document.createElement('link');
@@ -28,16 +32,17 @@ function MyApp({ Component, pageProps }) {
 
 	useEffect(() => {
 		const handleRouteChange = (url) => {
-			window.gtag('config', 'G-71PYV2VNRK', { page_path: url });
+			if (hasConsent && typeof window.gtag === "function") window.gtag('config', 'G-71PYV2VNRK', { page_path: url });
 		};
 		Router.events.on('routeChangeComplete', handleRouteChange);
 		return () => Router.events.off('routeChangeComplete', handleRouteChange);
-	}, [Router.events]);
+	}, [Router.events, hasConsent]);
 
 	return (
 		<>
 			{/*  Global site tag (gtag.js) - Google Analytics */}
-			<Script
+			{hasConsent && (<>
+<Script
 				src="https://www.googletagmanager.com/gtag/js?id=G-71PYV2VNRK"
 				strategy="afterInteractive"
 			/>
@@ -59,8 +64,8 @@ function MyApp({ Component, pageProps }) {
 					gtag('config', 'G-71PYV2VNRK', { page_path: window.location.pathname });
 				`}
 			</Script>
-
-			<ConsentFooter />
+			</>)}
+			<ConsentFooter onAccept={() => setHasConsent(true)} />
 			<Component {...pageProps} />
 		</>
 	)

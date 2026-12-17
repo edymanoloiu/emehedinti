@@ -9,9 +9,18 @@
             <link>https://emehedinti.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 19:52:39 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 12:16:37 GMT</lastBuildDate>
         <atom:link href="https://emehedinti.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[PUZ pentru o sală de evenimente în Șimian, analizat de comisia de urbanism Mehedinți]]></title>
+            <description><![CDATA[Pe agenda din 15 decembrie s-a aflat și actualizarea planului urbanistic general al comunei Voloiac.]]></description>
+            <link>https://emehedinti.ro/post/simian-voloiac-documentatii-urbanism-ctatu-decembrie</link>
+            <guid isPermaLink="true">https://emehedinti.ro/post/simian-voloiac-documentatii-urbanism-ctatu-decembrie</guid>
+            <category><![CDATA[Știri locale]]></category>
+            <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/simian-voloiac-documentatii-urbanism-ctatu-decembrie.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Drobeta caută arhitect-șef; dosarele se depun până pe 4 ianuarie]]></title>
             <description><![CDATA[Primăria a anunțat concurs pentru funcția vacantă, cu probă scrisă pe 19 ianuarie și interviu pe 22 ianuarie.]]></description>
@@ -197,24 +206,6 @@
             <category><![CDATA[Evenimente si cultura]]></category>
             <pubDate>Wed, 25 Nov 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/mehedinti-scoala-emehedinti-26-noiembrie-2026.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Două persoane au murit în incendii de locuință în Mehedinți, în octombrie și noiembrie]]></title>
-            <description><![CDATA[Bilanțul ISU indică o creștere cu 604 a numărului de misiuni față de aceeași perioadă din 2025.]]></description>
-            <link>https://emehedinti.ro/post/mehedinti-bilan-emehedinti-25-noiembrie-2026</link>
-            <guid isPermaLink="true">https://emehedinti.ro/post/mehedinti-bilan-emehedinti-25-noiembrie-2026</guid>
-            <category><![CDATA[Azi in Drobeta‑Turnu Severin]]></category>
-            <pubDate>Tue, 24 Nov 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/mehedinti-bilan-emehedinti-25-noiembrie-2026.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Exercițiu interinstituțional la secția de boli infecțioase din Drobeta]]></title>
-            <description><![CDATA[Toate victimele, focarele și incendiul au făcut parte din scenariu; obiectivul a fost testarea coordonării în cazul unei epidemii suprapuse peste o urgență la spital.]]></description>
-            <link>https://emehedinti.ro/post/mehedinti-exercitiu-emehedinti-25-noiembrie-2026</link>
-            <guid isPermaLink="true">https://emehedinti.ro/post/mehedinti-exercitiu-emehedinti-25-noiembrie-2026</guid>
-            <category><![CDATA[Azi in Drobeta‑Turnu Severin]]></category>
-            <pubDate>Tue, 24 Nov 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/mehedinti-exercitiu-emehedinti-25-noiembrie-2026.webp" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

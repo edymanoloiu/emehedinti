@@ -1,5 +1,5 @@
 import Script from 'next/script'
-import ConsentFooter from "../components/consentFooter";
+import ConsentFooter, { getConsentPreferences } from "../components/consentFooter";
 import Router from 'next/router';
 import { useEffect, useState } from 'react';
 
@@ -11,7 +11,8 @@ import "../styles/gillion-home.css";
 function MyApp({ Component, pageProps }) {
 	const [hasConsent, setHasConsent] = useState(false);
 	useEffect(() => {
-		setHasConsent(document.cookie.split("; ").some((cookie) => cookie === "drobetaConsent=true"));
+		const consent = getConsentPreferences();
+		setHasConsent(Boolean(consent?.analytics && consent?.marketing));
 	}, []);
 	useEffect(() => {
 		const loadLink = (href) => {

@@ -9,7 +9,7 @@
             <link>https://emehedinti.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 11:05:14 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 12:08:00 GMT</lastBuildDate>
         <atom:link href="https://emehedinti.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
         <item>
@@ -22,6 +22,15 @@
             <category><![CDATA[ghiduri auto]]></category>
             <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
             <enclosure url="/images/posts/cautimasina-publicatie-auto-aplicatie-cautare-ai-2026.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Unde pot dona sânge severinenii: Centrul de Transfuzie de pe strada Topolniței]]></title>
+            <description><![CDATA[După campania din 16 decembrie, Episcopia Severinului și Strehaiei a transmis un nou îndemn la donare. Centrul de Transfuzie Sanguină Mehedinți funcționează în Drobeta-Turnu Severin.]]></description>
+            <link>https://emehedinti.ro/post/centru-transfuzie-drobeta-donatori-actiune-16-decembrie</link>
+            <guid isPermaLink="true">https://emehedinti.ro/post/centru-transfuzie-drobeta-donatori-actiune-16-decembrie</guid>
+            <category><![CDATA[Actualitate]]></category>
+            <pubDate>Fri, 18 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/centru-transfuzie-drobeta-donatori-actiune-16-decembrie.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Poliția de Frontieră pregătește controalele pentru fluxul de sărbători spre Serbia]]></title>
@@ -200,15 +209,6 @@
             <category><![CDATA[Prețurile zilei]]></category>
             <pubDate>Fri, 27 Nov 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/mehedinti-proiect-scoala-nu-ti-fie-frica-vorbeste.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Mehedinți: cod galben de ninsoare, strat estimat la 15–20 cm]]></title>
-            <description><![CDATA[Avertizarea începe pe 28 noiembrie la ora 15:00 și se încheie duminică la 10:00; izolat stratul poate depăși 25 cm.]]></description>
-            <link>https://emehedinti.ro/post/mehedinti-cod-galben-ninsoare-15-20-cm-28-29-noiembrie-2026</link>
-            <guid isPermaLink="true">https://emehedinti.ro/post/mehedinti-cod-galben-ninsoare-15-20-cm-28-29-noiembrie-2026</guid>
-            <category><![CDATA[Azi in Drobeta‑Turnu Severin]]></category>
-            <pubDate>Thu, 26 Nov 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/mehedinti-cod-galben-ninsoare-15-20-cm-28-29-noiembrie-2026.webp" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

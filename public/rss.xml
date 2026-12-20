@@ -9,9 +9,19 @@
             <link>https://emehedinti.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 12:08:00 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 10:56:50 GMT</lastBuildDate>
         <atom:link href="https://emehedinti.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Controalele poliției în Mehedinți pe 17 decembrie: 89 de sancțiuni și șapte permise suspendate]]></title>
+            <description><![CDATA[IPJ a comunicat bilanțul intervențiilor și verificărilor din județ, inclusiv 24 de evenimente sesizate.]]></description>
+            <link>https://emehedinti.ro/post/mehedinti-politia-17-decembrie-89-sanctiuni-sapte-permise</link>
+            <guid isPermaLink="true">https://emehedinti.ro/post/mehedinti-politia-17-decembrie-89-sanctiuni-sapte-permise</guid>
+            <category><![CDATA[Evenimente si cultura]]></category>
+            <category><![CDATA[EVENIMENT]]></category>
+            <pubDate>Sat, 19 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/mehedinti-politia-17-decembrie-89-sanctiuni-sapte-permise.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[CautiMasina.ro separă publicația auto de aplicația de căutare]]></title>
             <description><![CDATA[Știrile, testele și ghidurile rămân pe CautiMasina.ro. Cercetarea personalizată a ofertelor auto este disponibilă în aplicația separată.]]></description>
@@ -199,16 +209,6 @@
             <category><![CDATA[Prețurile zilei]]></category>
             <pubDate>Fri, 27 Nov 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/anm-cod-galben-28-29-noiembrie-2026-emehedinti.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[„Nu-ți fie frică! Vorbește!”, proiect lansat la Colegiul Național Traian]]></title>
-            <description><![CDATA[IPJ și ISJ Mehedinți urmăresc prevenirea violenței, bullyingului și consumului de droguri în școli.]]></description>
-            <link>https://emehedinti.ro/post/mehedinti-proiect-scoala-nu-ti-fie-frica-vorbeste</link>
-            <guid isPermaLink="true">https://emehedinti.ro/post/mehedinti-proiect-scoala-nu-ti-fie-frica-vorbeste</guid>
-            <category><![CDATA[Azi in Drobeta‑Turnu Severin]]></category>
-            <category><![CDATA[Prețurile zilei]]></category>
-            <pubDate>Fri, 27 Nov 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/mehedinti-proiect-scoala-nu-ti-fie-frica-vorbeste.webp" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

@@ -9,7 +9,7 @@
             <link>https://emehedinti.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 21 Dec 2026 10:41:28 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 12:05:15 GMT</lastBuildDate>
         <atom:link href="https://emehedinti.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
         <item>
@@ -21,6 +21,16 @@
             <category><![CDATA[decembrie 2026]]></category>
             <pubDate>Sun, 20 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/corcova-trei-retinuti-violente-amenintari-decembrie.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Poliția Mehedinți: 89 de sancțiuni și șapte permise suspendate într-o zi]]></title>
+            <description><![CDATA[IPJ a verificat 174 de vehicule și 204 persoane pe 17 decembrie. Valoarea amenzilor a depășit 56.000 lei.]]></description>
+            <link>https://emehedinti.ro/post/mehedinti-politie-17-decembrie-89-sanctiuni-56-mii-lei</link>
+            <guid isPermaLink="true">https://emehedinti.ro/post/mehedinti-politie-17-decembrie-89-sanctiuni-56-mii-lei</guid>
+            <category><![CDATA[știri locale]]></category>
+            <category><![CDATA[decembrie 2026]]></category>
+            <pubDate>Sun, 20 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/mehedinti-politie-17-decembrie-89-sanctiuni-56-mii-lei.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Controalele poliției în Mehedinți pe 17 decembrie: 89 de sancțiuni și șapte permise suspendate]]></title>
@@ -199,16 +209,6 @@
             <category><![CDATA[Sărbători cu copiii]]></category>
             <pubDate>Sun, 29 Nov 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/ce-sa-faci-cu-copiii-de-sarbatori-in-drobeta-turnu-severin-ghid-pentru-familii-2.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Frig accentuat în județul Mehedinți: noua avertizare ANM expiră miercuri la ora 10:00]]></title>
-            <description><![CDATA[ANM a inclus județul Mehedinți în atenționarea din 29 noiembrie–2 decembrie. Minimele regionale sunt estimate la −18…−10 °C, iar gerul se extinde în nopțile următoare.]]></description>
-            <link>https://emehedinti.ro/post/cod-galben-ger-emehedinti-29-noiembrie-2-decembrie-2026</link>
-            <guid isPermaLink="true">https://emehedinti.ro/post/cod-galben-ger-emehedinti-29-noiembrie-2-decembrie-2026</guid>
-            <category><![CDATA[Evenimente si cultura]]></category>
-            <category><![CDATA[EVENIMENT]]></category>
-            <pubDate>Sat, 28 Nov 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/cod-galben-ger-emehedinti-29-noiembrie-2-decembrie-2026.webp" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

@@ -9,9 +9,19 @@
             <link>https://emehedinti.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 21 Dec 2026 12:05:15 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 11:00:55 GMT</lastBuildDate>
         <atom:link href="https://emehedinti.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Corcova: trei bărbați reținuți după un conflict la o stație de carburant]]></title>
+            <description><![CDATA[Poliția cercetează violențe și presupuse amenințări adresate unor persoane vătămate și unui martor minor.]]></description>
+            <link>https://emehedinti.ro/post/corcova-statie-carburanti-trei-retinuti-conflict-ancheta</link>
+            <guid isPermaLink="true">https://emehedinti.ro/post/corcova-statie-carburanti-trei-retinuti-conflict-ancheta</guid>
+            <category><![CDATA[emehedinti]]></category>
+            <category><![CDATA[corcova]]></category>
+            <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/corcova-statie-carburanti-trei-retinuti-conflict-ancheta.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Trei bărbați din Corcova, reținuți după un conflict la o benzinărie]]></title>
             <description><![CDATA[Poliția investighează violențe din 11 decembrie și presupuse amenințări ulterioare la adresa victimelor și a unui martor minor.]]></description>
@@ -198,17 +208,6 @@
             <category><![CDATA[Prim ajutor]]></category>
             <pubDate>Tue, 01 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/mehedinti-isu-15-interventii-29-noiembrie-2026-b.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Sărbători cu copiii în Drobeta-Turnu Severin: locuri de vizitat și un plan fără grabă]]></title>
-            <description><![CDATA[Idei de sărbători cu copiii în Drobeta-Turnu Severin: Muzeul Regiunii Porților de Fier, o plimbare de iarnă și ce program trebuie verificat înainte de plecare.]]></description>
-            <link>https://emehedinti.ro/post/ce-sa-faci-cu-copiii-de-sarbatori-in-drobeta-turnu-severin-ghid-pentru-familii-2</link>
-            <guid isPermaLink="true">https://emehedinti.ro/post/ce-sa-faci-cu-copiii-de-sarbatori-in-drobeta-turnu-severin-ghid-pentru-familii-2</guid>
-            <category><![CDATA[Local]]></category>
-            <category><![CDATA[Drobeta-Turnu Severin]]></category>
-            <category><![CDATA[Sărbători cu copiii]]></category>
-            <pubDate>Sun, 29 Nov 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/ce-sa-faci-cu-copiii-de-sarbatori-in-drobeta-turnu-severin-ghid-pentru-familii-2.webp" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

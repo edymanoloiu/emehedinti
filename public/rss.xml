@@ -9,7 +9,7 @@
             <link>https://emehedinti.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 11:00:55 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 19:34:48 GMT</lastBuildDate>
         <atom:link href="https://emehedinti.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
         <item>
@@ -21,6 +21,15 @@
             <category><![CDATA[corcova]]></category>
             <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/corcova-statie-carburanti-trei-retinuti-conflict-ancheta.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Șofer fără permis, depistat pe bulevardul Revoluției din Drobeta]]></title>
+            <description><![CDATA[IPJ Mehedinți a comunicat rezultatul de 0,48 mg/l la alcooltest; probele biologice urmează să clarifice restul verificărilor.]]></description>
+            <link>https://emehedinti.ro/post/drobeta-bulevardul-revolutiei-sofer-fara-permis-048-alcool</link>
+            <guid isPermaLink="true">https://emehedinti.ro/post/drobeta-bulevardul-revolutiei-sofer-fara-permis-048-alcool</guid>
+            <category><![CDATA[emehedinti]]></category>
+            <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/drobeta-bulevardul-revolutiei-sofer-fara-permis-048-alcool.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Trei bărbați din Corcova, reținuți după un conflict la o benzinărie]]></title>
@@ -197,17 +206,6 @@
             <category><![CDATA[Cod galben]]></category>
             <pubDate>Tue, 01 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/cod-galben-frig-mehedinti-3-decembrie-2026-1.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Primul ajutor, două treimi din misiunile ISU Mehedinți raportate pe 29 noiembrie]]></title>
-            <description><![CDATA[Din cele 15 intervenții trecute în bilanțul județean, zece au fost pentru prim ajutor.]]></description>
-            <link>https://emehedinti.ro/post/mehedinti-isu-15-interventii-29-noiembrie-2026-b</link>
-            <guid isPermaLink="true">https://emehedinti.ro/post/mehedinti-isu-15-interventii-29-noiembrie-2026-b</guid>
-            <category><![CDATA[Mehedinți]]></category>
-            <category><![CDATA[Pompieri]]></category>
-            <category><![CDATA[Prim ajutor]]></category>
-            <pubDate>Tue, 01 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/mehedinti-isu-15-interventii-29-noiembrie-2026-b.webp" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

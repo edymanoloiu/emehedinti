@@ -5,8 +5,8 @@
 postFormat: 'standard'
 story: true
 trending: true
-title: "Un ONG cere anchetarea activitÄÈii Èi veniturilor lui Marian GodinÄ: âCircul a mers prea departeâ"
-excerpt: "Un ONG a sesizat Inspectoratul General al PoliÈiei RomÃ¢ne, Corpul de Control al Ministerului Afacerilor Interne Èi AgenÈia NaÈionalÄ de Integritate Ã®n cazul poliÈistului..."
+title: "Un ONG cere anchetarea activității și veniturilor lui Marian Godină: „Circul a mers prea departe”"
+excerpt: "Un ONG a sesizat Inspectoratul General al Poliției Române, Corpul de Control al Ministerului Afacerilor Interne și Agenția Națională de Integritate în cazul polițistului..."
 featureImg: /images/posts/2026-08-01-t02-marian-godina-emehedinti.webp
 thumb: /images/posts/2026-08-01-t02-marian-godina-emehedinti.webp
 date: Aug 1 2026
@@ -23,12 +23,12 @@ tags:
 - Știri
 - Trending
 ---
-# Un ONG cere anchetarea activitÄÈii Èi veniturilor lui Marian GodinÄ: âCircul a mers prea departeâ
+# Un ONG cere anchetarea activității și veniturilor lui Marian Godină: „Circul a mers prea departe”
 
-Actualizare: un ONG a sesizat Inspectoratul General al PoliÈiei RomÃ¢ne, Corpul de Control al Ministerului Afacerilor Interne Èi AgenÈia NaÈionalÄ de Integritate Ã®n cazul poliÈistului Marian GodinÄ.
+Actualizare: un ONG a sesizat Inspectoratul General al Poliției Române, Corpul de Control al Ministerului Afacerilor Interne și Agenția Națională de Integritate în cazul polițistului Marian Godină.
 
-AsociaÈia Patria Prima a anunÈat, Ã®ntr-o postare publicatÄ pe Facebook pe 29 iulie, cÄ a depus sesizÄri oficiale la cele trei instituÈii referitoare la poliÈistul-influencer. ReprezentanÈii organizaÈiei precizeazÄ cÄ demersul nu are legÄturÄ cu faptul cÄ Marian GodinÄ Ã®Èi exprimÄ opiniile pe reÈelele sociale, ci cu ceea ce ei considerÄ o posibilÄ incompatibilitate Ã®ntre funcÈia de poliÈist Èi amploarea activitÄÈii sale publice.
+Asociația Patria Prima a anunțat, într-o postare publicată pe Facebook pe 29 iulie, că a depus sesizări oficiale la cele trei instituții referitoare la polițistul-influencer. Reprezentanții organizației precizează că demersul nu are legătură cu faptul că Marian Godină își exprimă opiniile pe rețelele sociale, ci cu ceea ce ei consideră o posibilă incompatibilitate între funcția de polițist și amploarea activității sale publice.
 
-ÂL-am reclamat ieri pe dl GodinÄ. Oficial, cu numÄr de Ã®nregistrare, la IGPR, la Corpul de Control MAI Èi la ANIâ, a transmis Patria Prima, care susÈine cÄ situaÈia ridicÄ Ã®ntrebÄri legate de statutul unui agent dintr-o structurÄ operativÄ a PoliÈiei RomÃ¢ne, a cÄrei activitate presupune, Ã®n mod normal, un anumit grad de discreÈie, dar care a devenit una dintre cele mai cunoscute persoane asociate instituÈiei.
+„L-am reclamat ieri pe dl Godină. Oficial, cu număr de înregistrare, la IGPR, la Corpul de Control MAI și la ANI”, a transmis Patria Prima, care susține că situația ridică întrebări legate de statutul unui agent dintr-o structură operativă a Poliției Române, a cărei activitate presupune, în mod normal, un anumit grad de discreție, dar care a devenit una dintre cele mai cunoscute persoane asociate instituției.
 
 Următoarele precizări oficiale vor arăta cât de mult se schimbă tabloul inițial și ce efect practic are informația publicată acum. Până atunci, faptele confirmate rămân reperul principal.

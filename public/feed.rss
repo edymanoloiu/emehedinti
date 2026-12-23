@@ -9,9 +9,20 @@
             <link>https://emehedinti.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 19:34:48 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 15:13:22 GMT</lastBuildDate>
         <atom:link href="https://emehedinti.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Planul IPJ Mehedinți pentru 25–27 decembrie: peste 450 de polițiști și 16 autospeciale radar pe zi]]></title>
+            <description><![CDATA[Echipajele rutiere vor supraveghea arterele principale și accesul spre zonele turistice, în paralel cu patrulele de ordine publică.]]></description>
+            <link>https://emehedinti.ro/post/politisti-mehedinti-craciun-450-radare-2026</link>
+            <guid isPermaLink="true">https://emehedinti.ro/post/politisti-mehedinti-craciun-450-radare-2026</guid>
+            <category><![CDATA[Mehedinți]]></category>
+            <category><![CDATA[poliție rutieră]]></category>
+            <category><![CDATA[Crăciun]]></category>
+            <pubDate>Tue, 22 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/politisti-mehedinti-craciun-450-radare-2026.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Corcova: trei bărbați reținuți după un conflict la o stație de carburant]]></title>
             <description><![CDATA[Poliția cercetează violențe și presupuse amenințări adresate unor persoane vătămate și unui martor minor.]]></description>
@@ -195,17 +206,6 @@
             <category><![CDATA[ANM]]></category>
             <pubDate>Wed, 02 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/ceata-gorj-mehedinti-3-decembrie-2026.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Cod galben de frig în Mehedinți până joi dimineață: minimele anunțate de ANM]]></title>
-            <description><![CDATA[ANM include județul Mehedinți în atenționarea valabilă până la 3 decembrie, ora 10:00. Minimele regionale sunt estimate la −15…−7 °C.]]></description>
-            <link>https://emehedinti.ro/post/cod-galben-frig-mehedinti-3-decembrie-2026-1</link>
-            <guid isPermaLink="true">https://emehedinti.ro/post/cod-galben-frig-mehedinti-3-decembrie-2026-1</guid>
-            <category><![CDATA[Mehedinți]]></category>
-            <category><![CDATA[Vreme]]></category>
-            <category><![CDATA[Cod galben]]></category>
-            <pubDate>Tue, 01 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/cod-galben-frig-mehedinti-3-decembrie-2026-1.webp" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

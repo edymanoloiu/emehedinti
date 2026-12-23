@@ -9,9 +9,20 @@
             <link>https://emehedinti.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 19:29:31 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 20:10:22 GMT</lastBuildDate>
         <atom:link href="https://emehedinti.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Când este deschis Supernova Drobeta de sărbători? Orele pentru fiecare zi]]></title>
+            <description><![CDATA[Vezi orarul Supernova Drobeta pe cele șase date de Crăciun și Revelion 2026–2027 și excepțiile importante pentru vizitatori.]]></description>
+            <link>https://emehedinti.ro/post/orar-supernova-drobeta-craciun-revelion-2026-2027</link>
+            <guid isPermaLink="true">https://emehedinti.ro/post/orar-supernova-drobeta-craciun-revelion-2026-2027</guid>
+            <category><![CDATA[Drobeta-Turnu Severin]]></category>
+            <category><![CDATA[Supernova Drobeta]]></category>
+            <category><![CDATA[Program de sărbători]]></category>
+            <pubDate>Tue, 22 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/orar-supernova-drobeta-craciun-revelion-2026-2027.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Planul IPJ Mehedinți pentru 25–27 decembrie: peste 450 de polițiști și 16 autospeciale radar pe zi]]></title>
             <description><![CDATA[Echipajele rutiere vor supraveghea arterele principale și accesul spre zonele turistice, în paralel cu patrulele de ordine publică.]]></description>
@@ -191,15 +202,6 @@
             <category><![CDATA[Știri locale]]></category>
             <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/simian-voloiac-documentatii-urbanism-ctatu-decembrie.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Drobeta caută arhitect-șef; dosarele se depun până pe 4 ianuarie]]></title>
-            <description><![CDATA[Primăria a anunțat concurs pentru funcția vacantă, cu probă scrisă pe 19 ianuarie și interviu pe 22 ianuarie.]]></description>
-            <link>https://emehedinti.ro/post/drobeta-concurs-arhitect-sef-dosare-4-ianuarie-2027</link>
-            <guid isPermaLink="true">https://emehedinti.ro/post/drobeta-concurs-arhitect-sef-dosare-4-ianuarie-2027</guid>
-            <category><![CDATA[Știri locale]]></category>
-            <pubDate>Tue, 15 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/drobeta-concurs-arhitect-sef-dosare-4-ianuarie-2027.webp" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

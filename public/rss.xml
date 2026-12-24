@@ -9,9 +9,20 @@
             <link>https://emehedinti.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 20:10:22 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 20:51:33 GMT</lastBuildDate>
         <atom:link href="https://emehedinti.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[ISU Mehedinți: 203 nereguli la 62 de controale în spații comerciale și restaurante]]></title>
+            <description><![CDATA[De la începutul lui decembrie, inspectorii au dat 121 de avertismente și 64 de amenzi, în valoare totală de 208.000 lei.]]></description>
+            <link>https://emehedinti.ro/post/mehedinti-62-controale-isu-203-nereguli-restaurante-comert</link>
+            <guid isPermaLink="true">https://emehedinti.ro/post/mehedinti-62-controale-isu-203-nereguli-restaurante-comert</guid>
+            <category><![CDATA[Mehedinți]]></category>
+            <category><![CDATA[ISU]]></category>
+            <category><![CDATA[prevenire incendii]]></category>
+            <pubDate>Wed, 23 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/mehedinti-62-controale-isu-203-nereguli-restaurante-comert.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Când este deschis Supernova Drobeta de sărbători? Orele pentru fiecare zi]]></title>
             <description><![CDATA[Vezi orarul Supernova Drobeta pe cele șase date de Crăciun și Revelion 2026–2027 și excepțiile importante pentru vizitatori.]]></description>
@@ -193,15 +204,6 @@
             <category><![CDATA[Azi in Drobeta‑Turnu Severin]]></category>
             <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://upload.wikimedia.org/wikipedia/commons/7/77/Turnul_de_ap%C4%83_din_Drobeta_Turnu_Severin.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[PUZ pentru o sală de evenimente în Șimian, analizat de comisia de urbanism Mehedinți]]></title>
-            <description><![CDATA[Pe agenda din 15 decembrie s-a aflat și actualizarea planului urbanistic general al comunei Voloiac.]]></description>
-            <link>https://emehedinti.ro/post/simian-voloiac-documentatii-urbanism-ctatu-decembrie</link>
-            <guid isPermaLink="true">https://emehedinti.ro/post/simian-voloiac-documentatii-urbanism-ctatu-decembrie</guid>
-            <category><![CDATA[Știri locale]]></category>
-            <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/simian-voloiac-documentatii-urbanism-ctatu-decembrie.webp" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
